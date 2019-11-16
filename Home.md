@@ -1,1 +1,4 @@
-Welcome to the gophercises wiki!
+# Go Cookbook
+
+- [[main]]
+
